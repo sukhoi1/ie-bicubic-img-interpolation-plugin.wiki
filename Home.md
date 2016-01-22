@@ -1,6 +1,6 @@
-# IE bicubic high resolution img interpolation rendering
-
-Here is the list of browser high resolutio image rendering issues:
+# IE bicubic high resolution img interpolation rendering ( IE and Firefox high resolution image rendering issue )
+![Chrome img rendering versus IE (pixelation issue)](http://i.stack.imgur.com/i6Q3v.png)
+Here is the list of related pixelation questions:
 
 * High Resolution Image IE Browser Rendering / [Example 1](http://stackoverflow.com/questions/10108615/high-resolution-image-ie-browser-rendering)
 * Image scaling causes poor quality in firefox/internet explorer but not chrome / [Example 2](http://stackoverflow.com/questions/9945363/image-scaling-causes-poor-quality-in-firefox-internet-explorer-but-not-chrome)
