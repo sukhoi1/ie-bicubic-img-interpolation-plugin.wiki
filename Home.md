@@ -21,3 +21,7 @@ All these issue can be fixed via javascript
 * Firefox: https://developer.mozilla.org/en-US/docs/Web/CSS/image-rendering
 
 Comparing Explorer and firefox: http://help.dottoro.com/lcasdhhx.php
+
+## Using javascript and canvas to fix the image rendering issue
+
+[https://jsfiddle.net/5d58yxwv/](Code Sample)
