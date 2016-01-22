@@ -24,4 +24,4 @@ Comparing Explorer and firefox: http://help.dottoro.com/lcasdhhx.php
 
 ## Using javascript and canvas to fix the image rendering issue
 
-[https://jsfiddle.net/5d58yxwv/](Code Sample)
+![https://jsfiddle.net/5d58yxwv/](Code Sample)
