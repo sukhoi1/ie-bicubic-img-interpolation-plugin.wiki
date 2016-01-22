@@ -14,3 +14,10 @@ Unfortunately there is no simple css fix for IE since the following **filter ** 
 >  img { -ms-interpolation-mode: bicubic; } css does not work for IE9 and greater.
 
 All these issue can be fixed via javascript
+
+**Official documentation:**
+* Explorer: https://msdn.microsoft.com/en-us/library/aa752712(v=vs.85).aspx
+> The IHTMLCurrentStyle4::msInterpolationMode property is obsolete as of Windows Internet Explorer 9. Do not use.
+* Firefox: https://developer.mozilla.org/en-US/docs/Web/CSS/image-rendering
+
+Comparing Explorer and firefox: http://help.dottoro.com/lcasdhhx.php
