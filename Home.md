@@ -24,7 +24,7 @@ Comparing Explorer and firefox: http://help.dottoro.com/lcasdhhx.php
 
 ## Using javascript and canvas to fix the image rendering issue
 
-[Code Sample](https://jsfiddle.net/5d58yxwv/)
+## [Code Sample](https://jsfiddle.net/4ddv1d8a/)
 
 1. First we create a canvas of the same size as the image;
 2. We redraw several timesthe image to achieve the biqubic result;
