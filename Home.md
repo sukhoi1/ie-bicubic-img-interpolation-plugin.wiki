@@ -1,12 +1,14 @@
 # IE bicubic high resolution img interpolation rendering ( IE and Firefox high resolution image rendering issue )
 
-![Chrome img rendering versus IE (pixelation issue)](http://i.stack.imgur.com/i6Q3v.png)
-
 Here is the list of related pixelation questions:
 
 * High Resolution Image IE Browser Rendering / [Example 1](http://stackoverflow.com/questions/10108615/high-resolution-image-ie-browser-rendering)
 * Image scaling causes poor quality in firefox/internet explorer but not chrome / [Example 2](http://stackoverflow.com/questions/9945363/image-scaling-causes-poor-quality-in-firefox-internet-explorer-but-not-chrome)
 * The awful Internet Explorer Image renderengine / [Example 3](https://social.technet.microsoft.com/Forums/ie/en-US/e800cbaf-a539-43ba-b5f9-1d29fe709ddc/the-awful-internet-explorer-image-renderengine?forum=ieitprocurrentver)
+
+![Chrome img rendering versus IE (pixelation issue)](http://i.stack.imgur.com/i6Q3v.png)
+
+![On the left mobile screen opened in IE text is almost not visible](http://social.technet.microsoft.com/Forums/getfile/506590)
 
 Unfortunately there is no simple css fix for IE since the following **filter ** has been dropped for IE10+ browsers:
 >  img { -ms-interpolation-mode: bicubic; } css does not work for IE9 and greater.
