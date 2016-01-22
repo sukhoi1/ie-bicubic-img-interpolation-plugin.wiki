@@ -8,7 +8,7 @@ Here is the list of related pixelation questions:
 
 ![Chrome img rendering versus IE (pixelation issue)](http://i.stack.imgur.com/i6Q3v.png)
 
-![On the left mobile screen opened in IE text is almost not visible](http://social.technet.microsoft.com/Forums/getfile/506590)
+![Image example 2](http://social.technet.microsoft.com/Forums/getfile/506590)
 
 Unfortunately there is no simple css fix for IE since the following **filter ** has been dropped for IE10+ browsers:
 >  img { -ms-interpolation-mode: bicubic; } css does not work for IE9 and greater.
