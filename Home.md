@@ -25,3 +25,9 @@ Comparing Explorer and firefox: http://help.dottoro.com/lcasdhhx.php
 ## Using javascript and canvas to fix the image rendering issue
 
 [Code Sample](https://jsfiddle.net/5d58yxwv/)
+
+1. First we create a canvas of the same size as the image;
+2. We redraw several timesthe image to achieve the biqubic result;
+3. Finally, the pilated image is removed.
+
+I believe that step 4 is possible: subsitute the canvas with the high quality image.
