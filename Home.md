@@ -6,6 +6,8 @@ Here is the list of related pixelation questions:
 * Image scaling causes poor quality in firefox/internet explorer but not chrome / [Example 2](http://stackoverflow.com/questions/9945363/image-scaling-causes-poor-quality-in-firefox-internet-explorer-but-not-chrome)
 * The awful Internet Explorer Image renderengine / [Example 3](https://social.technet.microsoft.com/Forums/ie/en-US/e800cbaf-a539-43ba-b5f9-1d29fe709ddc/the-awful-internet-explorer-image-renderengine?forum=ieitprocurrentver)
 
+## [Demo](https://rawgit.com/Lygin/ie-bicubic-img-interpolation-plugin/master/index.html)
+
 ![Chrome img rendering versus IE (pixelation issue)](http://i.stack.imgur.com/i6Q3v.png)
 
 ![Image example 2](http://social.technet.microsoft.com/Forums/getfile/506590)
