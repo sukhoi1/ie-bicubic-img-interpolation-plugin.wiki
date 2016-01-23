@@ -27,6 +27,7 @@ Comparing Explorer and firefox: http://help.dottoro.com/lcasdhhx.php
 ## [Code Sample](https://jsfiddle.net/7139rf4t/)
 
 Algorithm: 
+
 1. First we create a canvas of the same size as the image;
 2. We redraw several times the canvas image to achieve the biqubic result;
 3. Finally, the pixelated image src value is updated to hight quality img stream and data-src attribute is added, canvas is removed.
