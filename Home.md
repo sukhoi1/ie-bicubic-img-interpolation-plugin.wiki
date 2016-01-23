@@ -24,7 +24,8 @@ Comparing Explorer and firefox: http://help.dottoro.com/lcasdhhx.php
 
 ## Using javascript and canvas to fix the image rendering issue
 
-## [Code Sample](https://jsfiddle.net/7139rf4t/18/)
+## [Demo](https://rawgit.com/Lygin/ie-bicubic-img-interpolation-plugin/master/index.html)
+## [Code Sample](https://jsfiddle.net/7139rf4t/29/)
 
 Algorithm: 
 
@@ -35,9 +36,8 @@ Algorithm:
 5. Finally, canvas is removed.
 
 P.S.:
-// parameters to consider
-// - convertTo: 'img' //'canvas' is not implemented
-// getRequestTimestamp: false, //addTimetampToImgUrl
-// dataScr: true, //copy scr attribute to data-src of result el
-// - canvas 2d vs WebGL
-// - crossOrigin: 'anonymous'
+Parameters to consider:
+- convertTo: 'img' or 'canvas'
+- dataScr: true, //save scr attribute value to data-src
+- canvas 2d vs WebGL (much faster),
+- crossOrigin: 'anonymous' //otherwise security error (Chrome, IE checked)
