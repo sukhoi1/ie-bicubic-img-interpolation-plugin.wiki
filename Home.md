@@ -33,3 +33,11 @@ Algorithm:
 3. The pixelated image link src is substituted by hight quality canvas img stream result;
 4. data-src attribute to keep the img reference;
 5. Finally, canvas is removed.
+
+P.S.:
+// parameters to consider
+// - convertTo: 'img' //'canvas' is not implemented
+// getRequestTimestamp: false, //addTimetampToImgUrl
+// dataScr: true, //copy scr attribute to data-src of result el
+// - canvas 2d vs WebGL
+// - crossOrigin: 'anonymous'
