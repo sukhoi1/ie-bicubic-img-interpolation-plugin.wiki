@@ -8,7 +8,7 @@ Here is the list of related pixelation questions:
 
 ![Chrome img rendering versus IE (pixelation issue)](http://i.stack.imgur.com/i6Q3v.png)
 
-## [Demo](https://rawgit.com/Lygin/ie-bicubic-img-interpolation-plugin/master/index.html)
+## [Demo for any version of IE or Edge](https://rawgit.com/Lygin/ie-bicubic-img-interpolation-plugin/master/index.html)
 
 ![Image example 2](http://social.technet.microsoft.com/Forums/getfile/506590)
 
@@ -26,7 +26,7 @@ Comparing Explorer and firefox: http://help.dottoro.com/lcasdhhx.php
 
 ## Using javascript and canvas to fix the image rendering issue
 
-## [Demo](https://rawgit.com/Lygin/ie-bicubic-img-interpolation-plugin/master/index.html)
+## [Demo for any version of IE or Edge](https://rawgit.com/Lygin/ie-bicubic-img-interpolation-plugin/master/index.html)
 
 Algorithm: 
 
