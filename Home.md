@@ -31,4 +31,4 @@ Algorithm:
 1. First we create a canvas (image to canvas mode only: of the same size as the image);
 2. We redraw several times the canvas image to achieve the biqubic transformation;
 3. the pixelated image src value is substituted by hight quality canvas img stream and data-src attribute is added;
-4. Finally, canvas is removed.
+4. Finally, canvas is removed (image to image mode).
