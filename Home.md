@@ -24,11 +24,12 @@ Comparing Explorer and firefox: http://help.dottoro.com/lcasdhhx.php
 
 ## Using javascript and canvas to fix the image rendering issue
 
-## [Code Sample](https://jsfiddle.net/7139rf4t/)
+## [Code Sample](https://jsfiddle.net/7139rf4t/18/)
 
 Algorithm: 
 
-1. First we create a canvas (image to canvas mode only: of the same size as the image);
-2. We redraw several times the canvas image to achieve the biqubic transformation;
-3. the pixelated image src value is substituted by hight quality canvas img stream and data-src attribute is added;
-4. Finally, canvas is removed (image to image mode).
+1. First, a hidden canvas is created;
+2. Canvas is rendered using a biqubic transformation algorithm;
+3. The pixelated image link src is substituted by hight quality canvas img stream result;
+4. data-src attribute to keep the img reference;
+5. Finally, canvas is removed.
