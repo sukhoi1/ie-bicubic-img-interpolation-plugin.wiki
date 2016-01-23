@@ -25,7 +25,6 @@ Comparing Explorer and firefox: http://help.dottoro.com/lcasdhhx.php
 ## Using javascript and canvas to fix the image rendering issue
 
 ## [Demo](https://rawgit.com/Lygin/ie-bicubic-img-interpolation-plugin/master/index.html)
-## [Code Sample](https://jsfiddle.net/7139rf4t/30/)
 
 Algorithm: 
 
